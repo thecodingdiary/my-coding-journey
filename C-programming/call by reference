@@ -1,0 +1,14 @@
+#include <stdio.h>
+void doublevalue(int *p)
+{
+  *p=(*p)*2;
+  printf("Double value is %d",*p);
+}
+int main()
+{
+    int a;
+    printf("enter a number");
+    scanf("%d",&a);
+    doublevalue(&a);
+    return 0;
+}
