@@ -1,0 +1,25 @@
+#include <stdio.h>
+int findsum(int a[5])
+{
+    int *p = a;
+    int i;
+    int sum=0;
+    for(i=0;i<5;i++)
+    {
+        sum=sum+*(p+i);
+    }
+    return sum;
+}
+int main()
+{
+    int a[5];
+    printf("enter 5 numbers");
+    for(int i=0;i<5;i++)
+    {
+        scanf("%d",&a[i]);
+    }
+    int result;
+    result=findsum(a);
+    printf("total sum=%d",result);
+    return 0;
+}
