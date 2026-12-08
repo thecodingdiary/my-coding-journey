@@ -1,0 +1,47 @@
+#include <stdio.h>
+int calculateTotal(int *p)
+{
+    int sum=0;
+    int i;
+    for(i=0;i<5;i++)
+    {
+        sum=sum+*(p+i);
+    }
+    return sum;
+}
+int main()
+{
+    int sum;
+    float avg;
+    int a[5];
+    printf("Enter your marks:");
+    for(int i=0;i<5;i++)
+    {
+        scanf("%d",&a[i]);
+    }
+    sum=calculateTotal(a);
+    avg=sum/5.0;
+    printf("Total Sum=%d\n",sum);
+    printf("Average=%.2f\n",avg);
+    if(avg>=90)
+    {
+        printf("Grade=A");
+    }
+    else if(avg>=75)
+    {
+        printf("Grade B");
+    }
+    else if(avg>=60)
+    {
+        printf("Grade C");
+    }
+    else if(avg>=40)
+    {
+        printf("Grade D");
+    }
+    else
+    {
+        printf("Fail");
+    }
+    return 0;
+}
